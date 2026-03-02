@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg:#FAF7F2; --text:#0B1F3B; --accent:#1D74B7; --support:#D8C3A5; }
+body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); }
+a,button,input,select,textarea { outline-offset: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); }
